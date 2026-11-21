@@ -9,7 +9,7 @@
   outputs =
     { self, nixpkgs, systems, ... }:
     let
-      uuid = "fuck-screenshot@local";
+      uuid = "fuck-screenshot@masterzack69";
       eachSystem = nixpkgs.lib.genAttrs (import systems);
       pkgsFor = system: import nixpkgs { inherit system; };
     in
